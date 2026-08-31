@@ -1,0 +1,40 @@
+PS D:\INDOCOMPBF-BACKEND> tree /f
+Folder PATH listing for volume DATA
+Volume serial number is 000000D7 44AC:6614
+D:.
+│   .env
+│   cookies.txt
+│   index.php
+│   login.json
+│   player.json
+│   schema.sql
+│   test-db.php
+│   trace.txt
+│   update.json
+│
+├───auth
+│       login.php
+│       logout.php
+│       me.php
+│
+├───config
+│       database.php
+│       env.php
+│
+├───helpers
+│       auth.php
+│       cors.php
+│       player_order.php
+│       response.php
+│
+├───migrate
+│       import_players.php
+│
+└───players
+        create.php
+        delete.php
+        get.php
+        list.php
+        update.php
+
+PS D:\INDOCOMPBF-BACKEND>

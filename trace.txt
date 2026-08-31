@@ -1,0 +1,49 @@
+* Host localhost:8000 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8000...
+* Established connection to localhost (::1 port 8000) from ::1 port 62242 
+* using HTTP/1.x
+=> Send header, 196 bytes (0xc4)
+0000: POST /players/create.php HTTP/1.1
+0023: Host: localhost:8000
+0039: User-Agent: curl/8.21.0
+0052: Accept: */*
+005f: Cookie: PHPSESSID=fgratei1hqr8mtr3q6off1njn4
+008d: Content-Type: application/json
+00ad: Content-Length: 126
+00c2: 
+=> Send data, 126 bytes (0x7e)
+0000: ...{"name":"TEST_ADMIN","tier":"LT5","country":"Indonesia","imag
+0040: e":"","fruit":"Flame","discord":"","youtube":"","tiktok":""}
+* upload completely sent off: 126 bytes
+<= Recv header, 26 bytes (0x1a)
+0000: HTTP/1.1 400 Bad Request
+<= Recv header, 22 bytes (0x16)
+0000: Host: localhost:8000
+<= Recv header, 37 bytes (0x25)
+0000: Date: Wed, 26 Aug 2026 13:54:04 GMT
+<= Recv header, 19 bytes (0x13)
+0000: Connection: close
+<= Recv header, 26 bytes (0x1a)
+0000: X-Powered-By: PHP/8.3.30
+<= Recv header, 63 bytes (0x3f)
+0000: Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+<= Recv header, 59 bytes (0x3b)
+0000: Access-Control-Allow-Headers: Content-Type, Authorization
+<= Recv header, 31 bytes (0x1f)
+0000: Access-Control-Max-Age: 86400
+<= Recv header, 40 bytes (0x28)
+0000: Expires: Thu, 19 Nov 1981 08:52:00 GMT
+<= Recv header, 52 bytes (0x34)
+0000: Cache-Control: no-store, no-cache, must-revalidate
+<= Recv header, 18 bytes (0x12)
+0000: Pragma: no-cache
+<= Recv header, 47 bytes (0x2f)
+0000: Content-Type: application/json; charset=utf-8
+<= Recv header, 2 bytes (0x2)
+0000: 
+<= Recv data, 48 bytes (0x30)
+0000: {"success":false,"message":"Invalid JSON body."}
+<= Recv data, 0 bytes (0x0)
+* shutting down connection #0
